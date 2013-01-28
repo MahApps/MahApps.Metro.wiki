@@ -1,3 +1,9 @@
-Documentation located at [http://mahapps.com/MahApps.Metro/](http://mahapps.com/MahApps.Metro/)
+### Documentation
 
-If you wish to edit/update the documentation, checkout the `gh-pages` branch, and send a pull request
+Read it here: [http://mahapps.com/MahApps.Metro/](http://mahapps.com/MahApps.Metro/)
+
+You can help keep the documentation up to date by submitting a pull request on the `gh-pages` branch of this repository. If you're unfamiliar with GitHub Pages, the help guides [here](https://help.github.com/pages/) are a good place to start.
+
+### Bug Reports
+
+Please read [this page](https://github.com/MahApps/MahApps.Metro/wiki/About-Bug-Reports) before submitting an issue.
