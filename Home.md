@@ -1,3 +1,9 @@
+### Notes for Contributors
+
+Acronyms in common use:
+
+ - **[WIP]** - work in progress
+
 ### Documentation
 
 Read it here: [http://mahapps.com/MahApps.Metro/](http://mahapps.com/MahApps.Metro/)
