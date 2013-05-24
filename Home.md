@@ -2,7 +2,8 @@
 
 Acronyms in common use:
 
- - **[WIP]** - work in progress
+ - **[WIP]** - work in progress - this pull request is not complete but you can provide feedback on it
+ - **[RFC]** - request for comment - i'm not sure of this pull request, let me know what you think
 
 ### Documentation
 
