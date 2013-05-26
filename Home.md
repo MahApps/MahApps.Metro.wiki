@@ -17,7 +17,7 @@ Please read [this page](https://github.com/MahApps/MahApps.Metro/wiki/About-Bug-
 
 ### IRC Channel
 
-As an alternative to submitting an issue, you can join us in our unofficial IRC server located on [Freenode](http://freenode.net).
+As an alternative to submitting an issue, you can join us in our unofficial IRC channel located on [Freenode](http://freenode.net).
 * Server: irc.freenode.net
 * Port: 6667
 * Channel: #mametro
