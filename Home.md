@@ -5,6 +5,11 @@ Acronyms in common use:
  - **[WIP]** - work in progress - this pull request is not complete but you can provide feedback on it
  - **[RFC]** - request for comment - i'm not sure of this pull request, let me know what you think
 
+### Windows 8 Native Style Templates
+
+If you want to take a look at the real control style elements used by Windows Store Apps,
+Read it here: [XAML Native Win8 Store Apps Style](https://github.com/MahApps/MahApps.Metro/wiki/XAML-Native-Win8-Store-Apps-Style)
+
 ### Documentation
 
 Read it here: [http://mahapps.com/MahApps.Metro/](http://mahapps.com/MahApps.Metro/)
