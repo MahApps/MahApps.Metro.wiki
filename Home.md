@@ -8,7 +8,7 @@ Acronyms in common use:
 ### Windows 8 Native Style Templates
 
 If you want to take a look at the real control style elements used by Windows Store Apps,
-read it here: [XAML Native Win8 Store Apps Style](https://github.com/MahApps/MahApps.Metro/wiki/XAML-Native-Win8-Store-Apps-Style)
+read it here: (https://github.com/MahApps/MahApps.Metro/wiki/XAML-Native-Win8-Store-Apps-Style)
 
 ### Documentation
 
