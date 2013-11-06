@@ -35,13 +35,13 @@ Also the resource dictionary goes from 'Colours.xaml' to 'Colors.xaml'.
 
 ### ProgressIndicator
 
-```ProgressIndicator``` will be removed in future versions.  
+The ```ProgressIndicator``` will be removed in future versions.  
 For now, it will have an ```ObsoleteAttribute``` attached to it.  
 In future, use ```MetroProgressBar``` with ```Indeterminate``` set to ```true``` .
 
 ***
 
-##### TransitioningContentControl
+### TransitioningContentControl
 
 The ```TransitioningContentControl``` use now an enumeration for ```Transition``` .
 
