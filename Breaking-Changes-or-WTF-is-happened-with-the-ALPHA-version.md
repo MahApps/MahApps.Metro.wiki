@@ -1,3 +1,5 @@
+### Yes! It's an ALPHA version :-)
+
 ### MahApps Resource Dictionaries
 
 Yeah, all resource dictionaries can now be placed in your App.xaml.  
