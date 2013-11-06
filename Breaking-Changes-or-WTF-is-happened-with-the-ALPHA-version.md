@@ -28,8 +28,8 @@ That is a awesome change, because many people wanted that!
 
 ### 'Colours' -> 'Colors'
 
-Yes, we change all 'Colours' to 'Colors'! The naming of the colors were inconsistent so we decided to change the naming.  
-Also the resource dictionary goes from 'Colours.xaml' to 'Colors.xaml'.
+Yes, we change all ```Colours``` to ```Colors``` ! The naming of the colors were inconsistent so we decided to change the naming.  
+Also the resource dictionary goes from ```Colours.xaml``` to ```Colors.xaml``` .
 
 ***
 
