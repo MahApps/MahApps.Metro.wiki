@@ -1,4 +1,3 @@
-
 ### MahApps Resource Dictionaries
 
 Yeah, all resource dictionaries can now be placed in your App.xaml.  
@@ -38,13 +37,13 @@ Also the resource dictionary goes from 'Colours.xaml' to 'Colors.xaml'.
 
 ```ProgressIndicator``` will be removed in future versions.  
 For now, it will have an ```ObsoleteAttribute``` attached to it.  
-In future, use ```MetroProgressBar``` with ```Indeterminate``` set to ```true```.
+In future, use ```MetroProgressBar``` with ```Indeterminate``` set to ```true``` .
 
 ***
 
 ##### TransitioningContentControl
 
-The ```TransitioningContentControl``` use now an enumeration for ```Transition```
+The ```TransitioningContentControl``` use now an enumeration for ```Transition``` .
 
 ```csharp
     /// <summary>
