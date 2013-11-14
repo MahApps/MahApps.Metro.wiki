@@ -2,8 +2,8 @@
 
 ### MahApps Resource Dictionaries
 
-Yeah, all resource dictionaries can now be placed in your App.xaml.  
-That is a awesome change, because many people wanted that!
+Yeah, all resource dictionaries can now be placed in your App.xaml. No worries! If you choose not to move the resource dictionaries into App.xaml, nothing bad will happen.
+This is a awesome change, because many people wanted that!
 
 ```xml
 <Application x:Class="MetroDemo.App"
@@ -42,6 +42,10 @@ For now, it will have an ```ObsoleteAttribute``` attached to it.
 In future, use ```MetroProgressBar``` with ```Indeterminate``` set to ```true``` .
 
 ***
+
+### Panorama
+
+Like the ```ProgressIndicator```, the ```Panorama``` will be removed in future versions. There is a chance that it will be rewritten and reintroduced later on.
 
 ### TransitioningContentControl
 
