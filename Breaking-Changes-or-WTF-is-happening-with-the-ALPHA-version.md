@@ -91,3 +91,7 @@ The ```TransitioningContentControl``` use now an enumeration for ```Transition``
         Custom
     }
 ```
+
+### Validation
+
+TextBox, PasswordBox, ComboBox and DatePicker use now the Validation.ErrorTemplate for displaying errors. The default template is ```ValidationErrorTemplate```.
