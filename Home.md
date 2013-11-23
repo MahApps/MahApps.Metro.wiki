@@ -5,8 +5,6 @@ Acronyms in common use:
  - **[WIP]** - work in progress - this pull request is not complete but you can provide feedback on it
  - **[RFC]** - request for comment - i'm not sure of this pull request, let me know what you think
 
-Please send all Pull Requests to the ```dev``` branch.
-
 ### Windows 8 Native Style Templates
 
 If you want to take a look at the real control style elements used by Windows Store Apps,
