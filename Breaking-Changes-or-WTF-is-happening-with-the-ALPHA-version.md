@@ -1,4 +1,4 @@
-### Yes! It's an ALPHA version :-)
+### Yes! It's an ALPHA version :-) [WARNING: This page is only accurate for v0.11.3.1 (v0.12 on NuGet).]
 
 ### MahApps Resource Dictionaries
 
