@@ -20,7 +20,7 @@ The second solution, should for some reason that you need ```AllowsTransparency`
 - Go to https://microsoftdwayneneed.codeplex.com/
 - Get the lib and add it as a reference to your project.
 - Add ```xmlns:interop="clr-namespace:Microsoft.DwayneNeed.Interop;assembly=Microsoft.DwayneNeed"``` to your XAML.
-- Place your ReportViewer in the decorator:
+- Place your Control in the decorator:
 ```
         <interop:AirspaceDecorator AirspaceMode="Redirect"
                                    Background="White"
