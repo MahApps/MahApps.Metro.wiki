@@ -18,7 +18,7 @@ You can help keep the documentation up to date by submitting a pull request on t
 
 ### Breaking Changes
 
-**WARNING: This page is only accurate for v0.11.3.1 (v0.12 on NuGet).**
+**WARNING: This page is only accurate for v0.11.3.1 (v0.11 on NuGet).**
 
 [Breaking Changes or WTF is happening with the ALPHA version](https://github.com/MahApps/MahApps.Metro/wiki/Breaking-Changes-or-WTF-is-happening-with-the-ALPHA-version)
 
