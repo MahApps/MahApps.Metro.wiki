@@ -1,5 +1,7 @@
 ### Notes for Contributors
 
+[Frequently Asked Questions](FAQ)
+
 Acronyms in common use:
 
  - **[WIP]** - work in progress - this pull request is not complete but you can provide feedback on it
