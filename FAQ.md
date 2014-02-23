@@ -39,3 +39,10 @@ Chances are, your ```WebBrowser``` is being moved by the ```MetroWindow```'s bui
 
 #### Solution
 The solution to the issue is to set the ```WindowTransitionsEnabled``` property on your ```MetroWindow``` to ```false```.
+
+### 3. Why is my error template rectangle appearing above another control?
+![img](https://f.cloud.github.com/assets/6460270/1963354/6ea3ee70-829a-11e3-9458-f1677c4a49a4.png)
+While we don't exactly have an explaination as to why this happens, we *DO* have a solution for it.
+
+#### Solution
+Simply wrap your ```TextBox``` (or insert control with the validation template) in an ```AdornerDecorator```.
