@@ -1,6 +1,6 @@
 ### Notes for Contributors
 
-[Frequently Asked Questions](FAQ)
+Known issues with solutions can be found on the [Frequently Asked Questions](FAQ) page.
 
 Acronyms in common use:
 
