@@ -2,7 +2,7 @@
 
 Use CTRL+F (Command+F on OS X) to find what you're looking for!
 
-### 1. Why is so-and-so WinForms control invisible or not rendering? Why the WebBrowser (or other control) covering my flyout (or another control)? [AIRSPACE]
+### 1. Why is so-and-so WinForms control invisible or not rendering? Why is the WebBrowser (or other control) covering my flyout (or another control)? [AIRSPACE]
 What you are facing is an issue colloquially called the Airspace issue. Due to the different underlying graphical engines used in WinForms (GDI) and WPF (DirectX and such), there are some interop issues. Sometimes, your controls *appear* will be invisible. Sometimes, your WinForms control may overlap your WPF controls.
 
 It is important to know that this is an WPF issue, not a MahApps.Metro one. The *bug* is caused by the Window's ```AllowsTransparency``` property.
