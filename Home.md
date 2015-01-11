@@ -28,11 +28,6 @@ You can help keep the documentation up to date by submitting a pull request on t
 
 Please read [this page](https://github.com/MahApps/MahApps.Metro/wiki/About-Bug-Reports) before submitting an issue.
 
-### IRC Channel
+### Chatroom
 
-As an alternative to submitting an issue, you can join us in our official IRC channel located on [Freenode](http://freenode.net).
-* Server: irc.freenode.net
-* Port: 6667
-* Channel: #mametro
-
-If you do not have an IRC Client, I recommend downloading [HexChat](http://github.com/hexchat/hexchat) or you can join us via [WebChat](http://webchat.freenode.net/?channels=mametro&uio=d4).
+Drop in on the Gitter room - https://gitter.im/MahApps/MahApps.Metro - if you want to ask a question or discuss something with the team.
