@@ -10,7 +10,7 @@ Please include the version of the library which you are using. This will help us
 
 ### Details are crucial
 
-Pictures help to explain visual issues. A video or screencast helps to see animation issues. If these are relevant to your use cases, please include them.
+Pictures help to explain visual issues. If these are relevant to your use cases, please include them.
 
 ### Bugs vs features
 
