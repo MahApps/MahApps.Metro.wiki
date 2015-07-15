@@ -8,11 +8,11 @@ If you can include a working demo of the issue, you're 90% of the way there. Thi
 
 Please include the version of the library which you are using. This will help us to isolate the issue quicker.
 
-+### Details are crucial
+### Details are crucial
 
 Pictures help to explain visual issues. A video or screencast helps to see animation issues. If these are relevant to your use cases, please include them.
 
-+### Bugs vs features
+### Bugs vs features
 
 A bug is something that is wrong with a specific version of the application. A feature is a missing or new piece of functionality.
 
