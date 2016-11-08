@@ -21,7 +21,7 @@ The solution, should for some reason that you need `AllowsTransparency` to be se
 - Get (compile) the lib and add it as a reference to your project.
 - Add `xmlns:interop="clr-namespace:Microsoft.DwayneNeed.Interop;assembly=Microsoft.DwayneNeed"` to your XAML.
 - Place your Control in the `AirspaceDecorator`:
-```
+```xaml
 <interop:AirspaceDecorator AirspaceMode="Redirect"
                            Background="White"
                            IsInputRedirectionEnabled="True"
