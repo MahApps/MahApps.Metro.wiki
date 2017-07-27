@@ -1,8 +1,4 @@
-## Frequently Asked Questions
-
-Use CTRL+F (Command+F on OS X) to find what you're looking for!
-
-### Why is WindowsFormsHost and WebBrowser flickering?
+## Why is WindowsFormsHost and WebBrowser flickering?
 
 - Why is so-and-so WinForms control inside the `WindowsFormsHost` invisible or not rendering?
 - Why is the `WebBrowser` (or other control) covering my `Flyout` (or another control)? [AIRSPACE]
@@ -30,7 +26,7 @@ The solution, should for some reason that you need `AllowsTransparency` to be se
 </interop:AirspaceDecorator>
 ```
 
-### Why is my WebBrowser positioned incorrectly?
+## Why is my WebBrowser positioned incorrectly?
 
 ![img](https://f.cloud.github.com/assets/6658986/2183551/469a983c-97af-11e3-9096-c67f58d8ac35.PNG)
 *thanks to [@myCollections](https://github.com/myCollections) for providing this screenshot from [#1038](https://github.com/MahApps/MahApps.Metro/issues/1038)*
@@ -43,7 +39,7 @@ Chances are
 
 The solution for the issue is to set the `WindowTransitionsEnabled` property on your `MetroWindow` to `false` (or use the `AirspaceDecorator` explained above).
 
-### Why is my error template rectangle appearing above another control?
+## Why is my error template rectangle appearing above another control?
 
 ![img](https://f.cloud.github.com/assets/6460270/1963354/6ea3ee70-829a-11e3-9458-f1677c4a49a4.png)
 
@@ -53,7 +49,7 @@ Take a look to this [blog post](http://www.andyfrench.info/2014/03/validation-ad
 
 Simply wrap your `TextBox` (or the complete container) in an `AdornerDecorator`.
 
-### How do I use Dialogs synchronously?
+## How do I use Dialogs synchronously?
 
 The short answer is you can't, unless you use `ShowModalDialogExternally`. 
 
