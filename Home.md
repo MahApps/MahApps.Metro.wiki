@@ -17,7 +17,7 @@ Please read [this page](https://github.com/MahApps/MahApps.Metro/wiki/About-Bug-
 
 Drop in on the Gitter room - https://gitter.im/MahApps/MahApps.Metro - if you want to ask a question or discuss something with the team.
 
-## Styles
+### Styles
 
 If you want to take a look at the real control style elements used by Windows Store Apps,
 read it [here](https://github.com/MahApps/MahApps.Metro/wiki/XAML-Native-Win8-Store-Apps-Style).
