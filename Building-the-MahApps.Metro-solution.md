@@ -36,4 +36,4 @@ If this still not works and you get these lines at the output
 5>d:\projects\git\MahApps.Metro\src\Mahapps.Metro.Tests\Mahapps.Metro.Tests.Shared\Tests\TextBoxHelperTest.cs(222,100,222,114): error CS1061: 'Task<TextBoxHelperTestWindow>' does not contain a definition for 'ConfigureAwait' and no extension method 'ConfigureAwait' accepting a first argument of type 'Task<TextBoxHelperTestWindow>' could be found (are you missing a using directive or an assembly reference?)
 ```
 
-then build it twice. It's a problem with the .Net 4 test project which needs the `Microsoft.Bcl.Async` dlls. It seems that the build process doesn't get notified for the bcl build targets.
+then build it again. It's a problem with the .Net 4 test project which needs the `Microsoft.Bcl.Async` dlls. It seems that the build process doesn't get notified for the bcl build targets.
