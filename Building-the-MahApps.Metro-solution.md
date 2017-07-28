@@ -2,7 +2,7 @@ To build the `MahApps.Metro` solution you need [Visual Studio 2015 or 2017 Commu
 
 MahApps uses [Paket](https://fsprojects.github.io/Paket/) to restore nested references. Normally this works automatically during the build.
 
-If this doesn't work and you see still these lines
+If this doesn't work and you still see these lines
 
 ```
 [Failure] Could not find a part of the path 'd:\projects\git\MahApps.Metro\src\paket-files\ControlzEx\ControlzEx\src\ControlzEx\BadgedEx.cs'.
