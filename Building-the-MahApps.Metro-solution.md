@@ -5,10 +5,10 @@ MahApps uses [Paket](https://fsprojects.github.io/Paket/) to restore nested refe
 If this doesn't work and you see still these lines
 
 ```
-[Failure] Could not find a part of the path 'C:\Users\jkarger\Downloads\MahApps.Metro-develop (2)\MahApps.Metro-develop\src\paket-files\ControlzEx\ControlzEx\src\ControlzEx\BadgedEx.cs'.
-[Failure] Could not find a part of the path 'C:\Users\jkarger\Downloads\MahApps.Metro-develop (2)\MahApps.Metro-develop\src\paket-files\ControlzEx\ControlzEx\src\ControlzEx\KeyboardNavigationEx.cs'.
-[Failure] Could not find a part of the path 'C:\Users\jkarger\Downloads\MahApps.Metro-develop (2)\MahApps.Metro-develop\src\paket-files\ControlzEx\ControlzEx\src\ControlzEx\BadgedEx.cs'.
-[Failure] Could not find a part of the path 'C:\Users\jkarger\Downloads\MahApps.Metro-develop (2)\MahApps.Metro-develop\src\paket-files\ControlzEx\ControlzEx\src\ControlzEx\KeyboardNavigationEx.cs'.
+[Failure] Could not find a part of the path 'C:\Users\JohnDoe\Downloads\MahApps.Metro-develop (2)\MahApps.Metro-develop\src\paket-files\ControlzEx\ControlzEx\src\ControlzEx\BadgedEx.cs'.
+[Failure] Could not find a part of the path 'C:\Users\JohnDoe\Downloads\MahApps.Metro-develop (2)\MahApps.Metro-develop\src\paket-files\ControlzEx\ControlzEx\src\ControlzEx\KeyboardNavigationEx.cs'.
+[Failure] Could not find a part of the path 'C:\Users\JohnDoe\Downloads\MahApps.Metro-develop (2)\MahApps.Metro-develop\src\paket-files\ControlzEx\ControlzEx\src\ControlzEx\BadgedEx.cs'.
+[Failure] Could not find a part of the path 'C:\Users\JohnDoe\Downloads\MahApps.Metro-develop (2)\MahApps.Metro-develop\src\paket-files\ControlzEx\ControlzEx\src\ControlzEx\KeyboardNavigationEx.cs'.
 ```
 
 then open a command line, go to your cloned directory and step in to the `src` folder. Now execute the following command
