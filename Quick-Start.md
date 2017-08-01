@@ -1,5 +1,5 @@
 To create a simple `MahApps.Metro` Application with a MetroWindow do this...
-
+In App.xaml
 ```XML
 <Application x:Class="WpfApplication.App"
              xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
