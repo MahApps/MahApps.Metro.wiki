@@ -1,4 +1,5 @@
 To create a simple `MahApps.Metro` Application with a MetroWindow do this...
+
 In App.xaml
 ```XML
 <Application x:Class="WpfApplication.App"
@@ -19,6 +20,7 @@ In App.xaml
 </Application>
 ```
 
+In MainWindow.xaml
 ```XML
 <controls:MetroWindow x:Class="WpfApplication.MainWindow"
                       xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
