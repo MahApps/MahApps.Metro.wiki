@@ -184,7 +184,7 @@ More informations about the reason of this decision can be found here:
 - [XAML Behaviors UWP Managed 1.1.0](https://www.pedrolamas.com/2016/02/23/xaml-behaviors-uwp-managed-1-1-0/)
 - [Strong-Named Assemblies](https://docs.microsoft.com/en-us/dotnet/framework/app-domains/strong-named-assemblies)
 
-## Closed Issues
+## Commits without PRs/Issues
 
 - [69afa65e](https://github.com/MahApps/MahApps.Metro/commit/79744525ee288f18e2d4086b245a431b2c764d48) Adopt `SpellCheck.IsEnabled` changes from `MaterialDesignInXamlToolkit` @ButchersBoy [#650](https://github.com/ButchersBoy/MaterialDesignInXamlToolkit/pull/650) Removes the extra hidden classes and enables flexible style changes, it's more WPF now.
 - [15bbe66d](https://github.com/MahApps/MahApps.Metro/commit/15bbe66ddd781b9f9326ea663e22513b925111bd) Inherit FontFamily and FontSize for `CalendarDayButton` and `CalendarButton` from `Calendar`.
