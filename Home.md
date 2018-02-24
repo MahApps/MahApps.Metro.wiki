@@ -28,4 +28,4 @@ The `CheckBox` and `RadioButton` styles adapted from styles created by [Brian La
 ### Breaking Changes
 
 * For version [0.11.3.1](https://github.com/MahApps/MahApps.Metro/wiki/Breaking-Changes-or-WTF-is-happening-with-the-ALPHA-version)
-* For version [0.14 to 1.0.0][https://github.com/MahApps/MahApps.Metro/wiki/Migration-Guide-for-v1.0)
+* For version [0.14 to 1.0.0](https://github.com/MahApps/MahApps.Metro/wiki/Migration-Guide-for-v1.0)
