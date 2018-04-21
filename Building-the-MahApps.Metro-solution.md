@@ -1,4 +1,6 @@
-To build the `MahApps.Metro` solution you need at least the [Visual Studio 2017 (15.6.5) Community Edition](<https://www.visualstudio.com/>). With https://github.com/MahApps/MahApps.Metro/pull/3213 we use `[MSBuild.Sdk.Extras](https://github.com/onovotny/MSBuildSdkExtras)` which allows us to avoid boiler plate project files and better multi targeting. If you use R# then you must have 2017.3.5 installed.
+To build the `MahApps.Metro` solution you need at least the [Visual Studio 2017 (15.6.5) Community Edition](<https://www.visualstudio.com/>).
+
+With [3213](https://github.com/MahApps/MahApps.Metro/pull/3213) we use `[MSBuild.Sdk.Extras](https://github.com/onovotny/MSBuildSdkExtras)` which allows us to avoid boiler plate project files and better multi targeting. If you use R# then you must have 2017.3.5 installed.
 
 MahApps uses [Paket](https://fsprojects.github.io/Paket/) to restore nested references. Normally this works automatically during the build.
 
