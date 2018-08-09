@@ -1,4 +1,5 @@
-To build the `MahApps.Metro` solution you need at least the [Visual Studio 2017 (15.6.5) Community Edition](<https://www.visualstudio.com/>).
+To build the `MahApps.Metro` solution you need at least the [Visual Studio 2017 (15.6.5) Community Edition](<https://www.visualstudio.com/>) and the .NET Core SDK with at least version 2.0.
+You can either include the .NET Core workload when installing Visual Studio 2017 to get the SDK or download the SDK from https://www.microsoft.com/net/download.
 
 With [3213](https://github.com/MahApps/MahApps.Metro/pull/3213) we use now the [`MSBuild.Sdk.Extras`](https://github.com/onovotny/MSBuildSdkExtras) which allows us to avoid boiler plate project files and better multi targeting. If you use R# then you must have 2017.3.5 installed.
 
