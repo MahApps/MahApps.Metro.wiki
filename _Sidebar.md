@@ -8,7 +8,7 @@
 * Pre-Releases
   + [2.0.0](Release-2.0.0)
 * Releases
-  + [1.6.0](../releases/tag/1.6.0)
+  + [1.6.0](../releases/tag/1.6.0), [1.6.1](../releases/tag/1.6.1), [1.6.2](../releases/tag/1.6.2), [1.6.3](../releases/tag/1.6.3), [1.6.4](../releases/tag/1.6.4), [1.6.5](../releases/tag/1.6.5)
   + [1.5.0](../releases/tag/1.5.0)
   + [1.4.0](../releases/tag/1.4.0), [1.4.1](../releases/tag/1.4.1), [1.4.2](../releases/tag/1.4.2), [1.4.3](../releases/tag/1.4.3)
   + [1.3.0](../releases/tag/1.3.0)
