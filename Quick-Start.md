@@ -1,6 +1,6 @@
-To create a simple `MahApps.Metro` Application with a MetroWindow do this...
+Follow these steps to use the `MahApps.Metro` style in your application.
 
-In App.xaml
+**Add the resources in App.xaml (v1.6.5 and older)**
 ```XML
 <Application x:Class="WpfApplication.App"
              xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
@@ -20,7 +20,25 @@ In App.xaml
 </Application>
 ```
 
-In MainWindow.xaml
+**Breaking change in v2.0**
+```XML
+<Application x:Class="WpfApplication.App"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             StartupUri="MainWindow.xaml">
+  <Application.Resources>
+    <ResourceDictionary>
+      <ResourceDictionary.MergedDictionaries>
+        <ResourceDictionary Source="pack://application:,,,/MahApps.Metro;component/Styles/Controls.xaml" />
+        <ResourceDictionary Source="pack://application:,,,/MahApps.Metro;component/Styles/Fonts.xaml" />
+        <ResourceDictionary Source="pack://application:,,,/MahApps.Metro;component/Styles/Themes/Light.Blue.xaml" />
+      </ResourceDictionary.MergedDictionaries>
+    </ResourceDictionary>
+  </Application.Resources>
+</Application>
+```
+
+**Change Window to MetroWindow in your main window**
 ```XML
 <controls:MetroWindow x:Class="WpfApplication.MainWindow"
                       xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
@@ -38,6 +56,8 @@ In MainWindow.xaml
 ```
 
 ```csharp
+using MahApps.Metro;
+
 namespace WpfApplication
 {
   public partial class MainWindow : MetroWindow
