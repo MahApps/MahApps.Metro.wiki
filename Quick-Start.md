@@ -1,6 +1,6 @@
 Follow these steps to use the `MahApps.Metro` style in your application.
 
-**Add the resources in App.xaml in v2.0 (breaking change)**
+### Add the resources in App.xaml in v2.0 (breaking change)
 ```XML
 <Application x:Class="WpfApplication.App"
              xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
@@ -18,7 +18,7 @@ Follow these steps to use the `MahApps.Metro` style in your application.
 </Application>
 ```
 
-**Add the resources in App.xaml (v1.6.5 and older)**
+### Add the resources in App.xaml (v1.6.5 and older)
 ```XML
 <Application x:Class="WpfApplication.App"
              xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
@@ -38,7 +38,7 @@ Follow these steps to use the `MahApps.Metro` style in your application.
 </Application>
 ```
 
-**Change Window to MetroWindow in your main window**
+### Change Window to MetroWindow in your main window
 ```XML
 <controls:MetroWindow x:Class="WpfApplication.MainWindow"
                       xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
