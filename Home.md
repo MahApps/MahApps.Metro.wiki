@@ -2,12 +2,12 @@
 
 ### Let's get started
 
+- [Quick Start](https://github.com/MahApps/MahApps.Metro/wiki/Quick-Start)
+- [Building](https://github.com/MahApps/MahApps.Metro/wiki/Building-the-MahApps.Metro-solution) the MahApps.Metro solution
 - [Documentation](https://github.com/MahApps/MahApps.Metro/wiki/Documentation)
 - [Releases and Release Notes](https://github.com/MahApps/MahApps.Metro/releases)
-- [Quick Start](https://github.com/MahApps/MahApps.Metro/wiki/Quick-Start)
 - [Icons](https://github.com/MahApps/MahApps.Metro/wiki/Icons) (MahApps.Metro.IconPacks)
 - [Contributing](https://github.com/MahApps/MahApps.Metro/wiki/Contributing) to MahApps.Metro
-- [Building](https://github.com/MahApps/MahApps.Metro/wiki/Building-the-MahApps.Metro-solution) the MahApps.Metro solution
 - [Visual Studio Templates](https://github.com/MahApps/MahApps.Metro/wiki/Visual-Studio-Templates)
 
 ### Bug Reports
