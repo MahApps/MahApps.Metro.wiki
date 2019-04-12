@@ -9,7 +9,7 @@ Quick started for developers
 
 What's in the box
 -----------------
-* `.NET Core 3.0.0 Preview 3` support (why, read [here])https://blogs.msdn.microsoft.com/dotnet/2018/10/04/update-on-net-core-3-0-and-net-framework-4-8/) )
+* `.NET Core 3.0.0 Preview 3` support (why, read [here](https://blogs.msdn.microsoft.com/dotnet/2018/10/04/update-on-net-core-3-0-and-net-framework-4-8/) )
 * Also targeting .Net 4.5, 4.6 and 4.7
 
 Older build instructions with Paket
