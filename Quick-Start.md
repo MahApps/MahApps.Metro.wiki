@@ -40,10 +40,10 @@ Follow these steps to use the `MahApps.Metro` style in your application.
 
 ### Change Window to MetroWindow in your main window
 ```XML
-<controls:MetroWindow x:Class="WpfApplication.MainWindow"
+<Controls:MetroWindow x:Class="WpfApplication.MainWindow"
                       xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
                       xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
-                      xmlns:controls="http://metro.mahapps.com/winfx/xaml/controls"
+                      xmlns:Controls="http://metro.mahapps.com/winfx/xaml/controls"
                       Title="MainWindow"
                       Height="600"
                       Width="800">
@@ -52,7 +52,7 @@ Follow these steps to use the `MahApps.Metro` style in your application.
     <!-- your content -->
 
   </Grid>
-</controls:MetroWindow>
+</Controls:MetroWindow>
 ```
 
 ```csharp
