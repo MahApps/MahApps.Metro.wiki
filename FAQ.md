@@ -1,4 +1,4 @@
-#### Here are some FAQs to help working well with `MahApps.Metro`
+### Here are some Tipps to help you working well with `MahApps.Metro`...
 
 - [[Why is WindowsFormsHost or WebBrowser content annoying me?]]
 - [[Why is my WebBrowser positioned incorrectly?]]
