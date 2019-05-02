@@ -1,10 +1,15 @@
 * [Home](Home)
   + [Quick Start](Quick-Start)
+  + [Building MahApps.Metro](Building-the-MahApps.Metro-solution)
+  + [Documentation](Documentation)
   + [FAQ](FAQ)
-  + [Icons](Icons)
-  + [Build MahApps.Metro](Building-the-MahApps.Metro-solution)
-* [Bug Reports](About-Bug-Reports)
-* [Contributing](Contributing)
+    - [[Why is WindowsFormsHost or WebBrowser content annoying me?]]
+    - [[Why is my WebBrowser positioned incorrectly?]]
+    - [[Why is my error template rectangle appearing above another control?]]
+    - [[How do I use Dialogs synchronously]]
+    - [[How to avoid infinite loops (application window will not appear) after upgrading to .Net to 4.7.x]]  + [Icons](Icons)
+  + [Contributing](Contributing)
+  + [Bug Reports](About-Bug-Reports)
 * Pre-Releases
   + [2.0.0](Release-2.0.0)
 * Releases
