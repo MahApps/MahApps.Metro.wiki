@@ -1,18 +1,16 @@
-## Welcome to MahApps.Metro
+# Welcome to MahApps.Metro
 
 ### Let's get started
 
-- [Quick Start](https://github.com/MahApps/MahApps.Metro/wiki/Quick-Start)
-- [Building](https://github.com/MahApps/MahApps.Metro/wiki/Building-the-MahApps.Metro-solution) the MahApps.Metro solution
-- [Documentation](https://github.com/MahApps/MahApps.Metro/wiki/Documentation)
-- [Releases and Release Notes](https://github.com/MahApps/MahApps.Metro/releases)
-- [Icons](https://github.com/MahApps/MahApps.Metro/wiki/Icons) (MahApps.Metro.IconPacks)
-- [Contributing](https://github.com/MahApps/MahApps.Metro/wiki/Contributing) to MahApps.Metro
-- [Visual Studio Templates](https://github.com/MahApps/MahApps.Metro/wiki/Visual-Studio-Templates)
-
-### Bug Reports
-
-Please read [this page](https://github.com/MahApps/MahApps.Metro/wiki/About-Bug-Reports) before submitting an issue.
+- [[Quick Start|Quick-Start]]
+- [[Building|Building-the-MahApps.Metro-solution]] the MahApps.Metro solution
+- [[Documentation]]
+- [[FAQ]]
+- [[Icons]] (MahApps.Metro.IconPacks)
+- [[Contributing]] to MahApps.Metro
+- [[Bug Reports|About-Bug-Reports]] Please read this before submitting an issue.
+- [[Visual Studio Templates|Visual-Studio-Templates]]
+- [Releases](https://github.com/MahApps/MahApps.Metro/releases)
 
 ### Chatroom
 
