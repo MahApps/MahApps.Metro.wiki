@@ -23,6 +23,7 @@ Set the `StarDefinitionsCanExceedAvailableSpace` switch to true in the app.confi
 ```
 
 **Additional context**
+
 https://docs.microsoft.com/en-us/dotnet/framework/migration-guide/runtime/4.7-4.7.1#resizing-a-grid-can-hang
 
 The reported problem above is fixed with this workaround. Hoping this might help others as the debug process can be quite hard. Again the bug is not MahApps related. This issue is a .net 4.7.x bug and not solved by Microsoft.
