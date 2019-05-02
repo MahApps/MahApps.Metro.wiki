@@ -1,6 +1,6 @@
 Quick started for developers
 ----------------------------
-* Download the `.NET Core 3.0.0 Preview 4` SDK from [here](https://github.com/dotnet/core/blob/master/release-notes/3.0/preview/3.0.0-preview4.md)
+* Download the `.NET Core 3.0.0 Preview 4` SDK and Runtime from [here](https://github.com/dotnet/core/blob/master/release-notes/3.0/preview/3.0.0-preview4.md)
   * Make sure you only have this dotnet core 3.0 installed!
 * Make sure you have [Visual Studio 2019](https://visualstudio.microsoft.com) installed (this could also be the Community Edition)
 * Clone the MahApps.Metro [repository](https://github.com/MahApps/MahApps.Metro)
