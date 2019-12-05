@@ -1,7 +1,7 @@
 ## Quick started for developers
 
-* Download the `.NET Core 3.0.0` SDK and Runtime from [here](https://github.com/dotnet/core/blob/master/release-notes/3.0/3.0.0/3.0.0-download.md)
-* Make sure you have [Visual Studio 2019 16.3.x (or Preview)](https://visualstudio.microsoft.com) installed (this could also be the Community Edition)
+* Download the `.NET Core 3.1.0` SDK and Runtime from [here](https://dotnet.microsoft.com/download/dotnet-core/3.1)
+* Make sure you have [Visual Studio 2019 16.4.x (or Preview)](https://visualstudio.microsoft.com) installed (this could also be the Community Edition)
 * Clone the MahApps.Metro [repository](https://github.com/MahApps/MahApps.Metro)
 * Open the solution from the `src` folder in Visual Studio 2019
 * Rebuild and you're done...
@@ -9,4 +9,5 @@
 ## What's in the box
 
 * [`.NET Core 3.0.0`](https://devblogs.microsoft.com/dotnet/announcing-net-core-3-0/) support (why, read [here](https://blogs.msdn.microsoft.com/dotnet/2018/10/04/update-on-net-core-3-0-and-net-framework-4-8/) )
+* [`.NET Core 3.1.0`](https://devblogs.microsoft.com/dotnet/announcing-net-core-3-1/) support
 * Also still targeting .Net 4.5, 4.6 and 4.7
