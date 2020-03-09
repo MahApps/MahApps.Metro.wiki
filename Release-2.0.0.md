@@ -58,9 +58,18 @@ Instead of something like `pack://application:,,,/MahApps.Metro;component/Styles
 </Application>
 ```
 
-## Colors and Brushes
+## Resource Keys
 
-In v2.0 we have added, renamed and removed various resource key names. So it's easier now to use with the prefix for colors `MahApps.Colors` and brushes `MahApps.Brushes`.
+The keys of various resources got rewritten. This makes it easier to fin dand use these resources in your applications.
+
+Final naming convention is:
+
+`MahApps.`
+
++ and the resource type which is one of `Colors.`, `Brushes.`, `Sizes.`, `Font.`, `Fonts.`, `Storyboard.`, `Styles.`, `Templates.`
++ and the target control for Templates and Styles (e.g. `Button.`, `Slider.`, `Window.`, ...)
++ an optional specifier which gives more context (e.g. `Slider` for `MahApps.Styles.Thumb` which helps understanding that this thumb style is for the context of a slider)
++ an optional category (e.g. `Metro`, `Flat`, `Square`, `Win10`, ...)
 
 ### Deleted Brushes
 
