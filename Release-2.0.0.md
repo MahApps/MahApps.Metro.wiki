@@ -532,9 +532,76 @@ In v2.0 we have added, renamed and removed various resource key names. So it's e
 
 </details>
 
-## Font Names and Sizes
+## Font Names
 
-Coming soon...
+<details>
+<summary>Click to show the list of deleted, renamed and new fonts</summary>
+
+<br />
+
+| Old Key                            | New Key                                  |
+|------------------------------------|------------------------------------------|
+|                                    | MahApps.Fonts.Family.SymbolTheme         |
+| DefaultFont                        | MahApps.Fonts.Family.Button              |
+| HeaderFontFamily                   | MahApps.Fonts.Family.Header              |
+|                                    | MahApps.Fonts.Family.Window.Title        |
+| ContentFontFamily                  | MahApps.Fonts.Family.Control             |
+| ToggleSwitchFontFamily             | MahApps.Fonts.Family.ToggleSwitch        |
+| ToggleSwitchHeaderFontFamily       | MahApps.Fonts.Family.ToggleSwitch.Header |
+| ToggleSwitchFontFamily.Win10       | -- deleted --                            |
+| ToggleSwitchHeaderFontFamily.Win10 | -- deleted --                            |
+
+</details>
+
+## Font Sizes
+
+<details>
+<summary>Click to show the list of deleted, renamed and new font sizes</summary>
+
+<br />
+
+| Old Key                          | New Key                               |
+|----------------------------------|---------------------------------------|
+| HeaderFontSize                   | MahApps.Font.Size.Header              |
+| SubHeaderFontSize                | MahApps.Font.Size.SubHeader           |
+| WindowTitleFontSize              | MahApps.Font.Size.Window.Title        |
+| NormalFontSize                   | MahApps.Font.Size.Default             |
+| ContentFontSize                  | MahApps.Font.Size.Content             |
+| FlatButtonFontSize               | MahApps.Font.Size.Button.Flat         |
+| TabItemFontSize                  | MahApps.Font.Size.TabItem             |
+| UpperCaseContentFontSize         | MahApps.Font.Size.Button              |
+| FloatingWatermarkFontSize        | MahApps.Font.Size.FloatingWatermark   |
+| ClearTextButtonFontSize          | MahApps.Font.Size.Button.ClearText    |
+| TooltipFontSize                  | MahApps.Font.Size.Tooltip             |
+| MenuFontSize                     | MahApps.Font.Size.Menu                |
+| ContextMenuFontSize              | MahApps.Font.Size.ContextMenu         |
+| StatusBarFontSize                | MahApps.Font.Size.StatusBar           |
+| DialogTitleFontSize              | MahApps.Font.Size.Dialog.Title        |
+| DialogMessageFontSize            | MahApps.Font.Size.Dialog.Message      |
+|                                  | MahApps.Font.Size.Dialog.Button       |
+| FlyoutHeaderFontSize             | MahApps.Font.Size.Flyout.Header       |
+| ToggleSwitchFontSize             | MahApps.Font.Size.ToggleSwitch        |
+| ToggleSwitchHeaderFontSize       | MahApps.Font.Size.ToggleSwitch.Header |
+| ToggleSwitchFontSize.Win10       | -- deleted --                         |
+| ToggleSwitchHeaderFontSize.Win10 | -- deleted --                         |
+
+</details>
+
+## Sizes
+
+<details>
+<summary>Click to show the list of deleted, renamed and new sizes</summary>
+
+<br />
+
+| Old Key                              | New Key                                  |
+|--------------------------------------|------------------------------------------|
+| MetroScrollBarHeight                 | MahApps.Sizes.ScrollBar.Height           |
+| MetroScrollBarWidth                  | MahApps.Sizes.ScrollBar.Width            |
+| HorizontalScrollBarRepeatButtonWidth | MahApps.Sizes.ScrollBar.HorizontalRepeatButton.Width |
+| VerticalScrollBarRepeatButtonHeight  | MahApps.Sizes.ScrollBar.VerticalRepeatButton.Height |
+
+</details>
 
 ## Styles and Templates
 
