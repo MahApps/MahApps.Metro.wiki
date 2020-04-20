@@ -60,7 +60,7 @@ Instead of something like `pack://application:,,,/MahApps.Metro;component/Styles
 
 ## Resource Keys
 
-The keys of various resources got rewritten. This makes it easier to fin dand use these resources in your applications.
+The keys of various resources got rewritten. This makes it easier to find and use these resources in your applications.
 
 Final naming convention is:
 
