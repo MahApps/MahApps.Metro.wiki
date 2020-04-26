@@ -2,7 +2,7 @@ Did you stumble upon a bug? Before reporting it to us, please check out the [FAQ
 
 If you've improved MahApps.Metro and think that other people would enjoy it, submit a pull request. Anyone and everyone is welcome to contribute.
 
-Please take a moment to review the [guidelines for contributing](.github/CONTRIBUTING.md).
+Please take a moment to review the [guidelines for contributing](https://github.com/MahApps/MahApps.Metro/blob/develop/.github/CONTRIBUTING.md).
 
 * [Bug reports](https://github.com/MahApps/MahApps.Metro/blob/develop/.github/CONTRIBUTING.md#bugs)
 * [Feature requests](https://github.com/MahApps/MahApps.Metro/blob/develop/.github/CONTRIBUTING.md#features)
