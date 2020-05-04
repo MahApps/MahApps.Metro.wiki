@@ -1,2 +1,1 @@
-GroupBoxHelper Problem
-1.6.5 Version Upgrade 2.0 GroupBoxHelper  not
+Full MahApps documentation is available at https://mahapps.com
