@@ -293,6 +293,7 @@ Final naming convention is:
 | MetroDataGrid.InactiveSelectionHighlightBrush | MahApps.Brushes.DataGrid.Selection.Background.Inactive |
 |                                          | MahApps.Brushes.DataGrid.Selection.BorderBrush.Inactive |
 | MetroDataGrid.InactiveSelectionHighlightTextBrush | MahApps.Brushes.DataGrid.Selection.Text.Inactive |
+|                                          | MahApps.Brushes.DataGrid.Selection.Text.MouseOver |
 |                                          | MahApps.Brushes.Badged.Background        |
 | MahApps.Metro.Brushes.Badged.DisabledBackgroundBrush | MahApps.Brushes.Badged.Background.Disabled |
 |                                          | MahApps.Brushes.Badged.Foreground        |
