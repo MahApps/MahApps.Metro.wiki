@@ -928,3 +928,98 @@ Final naming convention is:
 |                                          | MahApps.Styles.TextBox.Window.QuickLaunch.VisualStudio | VS/MetroWindow.xaml                      |
 
 </details>
+
+<details>
+<summary>Click to show the list of deleted, renamed and new control theme styles</summary>
+
+<br />
+
+| Old Key / Name                           | New Key / Name                           | Resource Dictionary                   |
+|------------------------------------------|------------------------------------------|---------------------------------------|
+| MahApps.Metro.Styles.ContentControlEx    | MahApps.Styles.ContentControlEx          | ContentControlEx.xaml                 |
+| MahApps.Metro.Styles.MetroThumbContentControl | MahApps.Styles.MetroThumbContentControl  | ContentControlEx.xaml                 |
+| FiveMinuteIndicator                      | MahApps.Templates.DateTimePicker.FiveMinuteIndicator | DateTimePicker.xaml                   |
+| MinuteIndicator                          | MahApps.Templates.DateTimePicker.MinuteIndicator | DateTimePicker.xaml                   |
+| TimePartPickerBase                       | MahApps.Styles.TimePickerBase            | DateTimePicker.xaml                   |
+| SplitButtonHorizontal                    | -- deleted --                            |                                       |
+| SplitButtonVertical                      | -- deleted --                            |                                       |
+| ButtonDropDownFocusVisual                | MahApps.Styles.DropDownButton.FocusVisualStyle | DropDownButton.xaml                   |
+|                                          | MahApps.Styles.FlipView                  | FlipView.xaml                         |
+| FlipViewTemplate                         | MahApps.Templates.FlipView               | FlipView.xaml                         |
+| ControlButton                            | MahApps.Styles.Button.FlipView.Navigation | FlipView.xaml                         |
+|                                          | MahApps.Styles.Flyout                    | Flyout.xaml                           |
+| HeaderTemplate                           | MahApps.Templates.Flyout.Header          | Flyout.xaml                           |
+| FlyoutTemplate                           | MahApps.Templates.Flyout                 | Flyout.xaml                           |
+| MahApps.Metro.Styles.HamburgerMenu       | MahApps.Styles.HamburgerMenu             | HamburgerMenu.xaml                    |
+| HamburgerButtonStyle                     | MahApps.Styles.Button.Hamburger          | HamburgerMenuTemplate.xaml            |
+| HamburgerScrollViewerStyle               | MahApps.Styles.ScrollViewer.Hamburger    | HamburgerMenuTemplate.xaml            |
+| HamburgerMenuItemFocusVisualTemplate     | MahApps.Templates.HamburgerMenuItem.FocusVisual | HamburgerMenuTemplate.xaml            |
+|                                          | MahApps.Styles.ListBoxItem.HamburgerBase | HamburgerMenuTemplate.xaml            |
+| HamburgerMenuItemStyle                   | MahApps.Styles.ListBoxItem.HamburgerMenuItem | HamburgerMenuTemplate.xaml            |
+|                                          | MahApps.Styles.TextBlock.HamburgerMenuHeader | HamburgerMenuTemplate.xaml            |
+|                                          | MahApps.Styles.ListBoxItem.HamburgerMenuHeader | HamburgerMenuTemplate.xaml            |
+|                                          | MahApps.Styles.ListBoxItem.HamburgerMenuSeparator | HamburgerMenuTemplate.xaml            |
+| HamburgerListBoxItemStyle                | -- deleted --                            |                                       |
+| HamburgerMenuListStyle                   | MahApps.Styles.ListBox.HamburgerMenu     | HamburgerMenuTemplate.xaml            |
+| HamburgerListBoxStyle                    | -- deleted --                            |                                       |
+| HamburgerMenuTemplate                    | MahApps.Templates.HamburgerMenu          | HamburgerMenuTemplate.xaml            |
+|                                          | MahApps.Styles.ListBoxItem.HamburgerMenuItem.CreatorsUpdate | HamburgerMenuTemplate.xaml            |
+|                                          | MahApps.Styles.HamburgerMenu.CreatorsUpdate | HamburgerMenu.xaml                    |
+| HorizontalMetroAnimatedSingleRowTabControl | MahApps.Templates.MetroAnimatedSingleRowTabControl.Horizontal | MetroAnimatedSingleRowTabControl.xaml |
+| VerticalMetroAnimatedSingleRowTabControl | MahApps.Templates.MetroAnimatedSingleRowTabControl.Vertical | MetroAnimatedSingleRowTabControl.xaml |
+| MahApps.Metro.Styles.MetroHeader         | MahApps.Styles.MetroHeader               | MetroHeader.xaml                      |
+| ProgressBarMinHeight                     | MahApps.Sizes.ProgressBar.MinHeight      | MetroProgressBar.xaml                 |
+| MahApps.Metro.Styles.MetroProgressBar    | MahApps.Styles.MetroProgressBar          | MetroProgressBar.xaml                 |
+|                                          | MahApps.Templates.MetroTabControl.KeepVisualTreeInMemory | MetroTabControl.xaml                  |
+|                                          | MahApps.Templates.MetroTabControl.DoNotKeepVisualTreeInMemory | MetroTabControl.xaml                  |
+| WindowTemplateKey                        | MahApps.Templates.MetroWindow            | MetroWindow.xaml                      |
+| CenterWindowTemplateKey                  | MahApps.Templates.MetroWindow.Center     | MetroWindow.xaml                      |
+| PivotHeaderTemplate                      | MahApps.Templates.PivotHeader            | Pivot.xaml                            |
+| PivotListViewItem                        | MahApps.Styles.ListViewItem.Pivot        | Pivot.xaml                            |
+| MahApps.Metro.Styles.RangeSlider.HorizontalMiddleThumb | MahApps.Styles.MetroThumb.RangeSlider.Horizontal.Middle | RangeSlider.xaml                      |
+| MahApps.Metro.Styles.RangeSlider.VerticalMiddleThumb | MahApps.Styles.MetroThumb.RangeSlider.Vertical.Middle | RangeSlider.xaml                      |
+| MahApps.Metro.Styles.RangeSlider.HorizontalTemplate | MahApps.Templates.RangeSlider.Horizontal | RangeSlider.xaml                      |
+| MahApps.Metro.Styles.RangeSlider.VerticalTemplate | MahApps.Templates.RangeSlider.Vertical   | RangeSlider.xaml                      |
+| MahApps.Metro.Styles.RangeSlider         | MahApps.Styles.RangeSlider               | RangeSlider.xaml                      |
+| MahApps.Metro.Styles.RangeSlider.HorizontalMiddleThumb.Win10 | MahApps.Styles.MetroThumb.RangeSlider.Horizontal.Middle.Win10 | RangeSlider.xaml                      |
+| MahApps.Metro.Styles.RangeSlider.VerticalMiddleThumb.Win10 | MahApps.Styles.MetroThumb.RangeSlider.Vertical.Middle.Win10 | RangeSlider.xaml                      |
+| MahApps.Metro.Styles.RangeSlider.HorizontalTemplate.Win10 | MahApps.Templates.RangeSlider.Horizontal.Win10 | RangeSlider.xaml                      |
+| MahApps.Metro.Styles.RangeSlider.VerticalTemplate.Win10 | MahApps.Templates.RangeSlider.Vertical.Win10 | RangeSlider.xaml                      |
+| MahApps.Metro.Styles.RangeSlider.Win10   | MahApps.Styles.RangeSlider.Win10         | RangeSlider.xaml                      |
+| SplitButtonHorizontal                    | MahApps.Templates.SplitButton.Horizontal | SplitButton.xaml                      |
+| SplitButtonVertical                      | MahApps.Templates.SplitButton.Vertical   | SplitButton.xaml                      |
+| ButtonSplitFocusVisual                   | MahApps.Styles.SplitButton.FocusVisualStyle | SplitButton.xaml                      |
+| WindowTitleThumbStyle                    | MahApps.Styles.Thumb.WindowTitle         | Thumb.xaml                            |
+| MahApps.Metro.Styles.ToggleSwitchButton  | -- deleted --                            |                                       |
+| MahApps.Metro.Styles.ToggleSwitch        | MahApps.Styles.ToggleSwitch              | ToggleSwitch.xaml                     |
+| WindowButtonCommandsTemplate             | MahApps.Templates.WindowButtonCommands   | WindowButtonCommands.xaml             |
+| MahApps.Metro.Templates.WindowButtonCommands.Win10 | MahApps.Templates.WindowButtonCommands.Win10 | WindowButtonCommands.xaml             |
+| MahApps.Metro.Styles.WindowButtonCommands | MahApps.Styles.WindowButtonCommands.Base | WindowButtonCommands.xaml             |
+|                                          | MahApps.Styles.WindowButtonCommands      | WindowButtonCommands.xaml             |
+| MahApps.Metro.Styles.WindowButtonCommands.Win10 | MahApps.Styles.WindowButtonCommands.Win10 | WindowButtonCommands.xaml             |
+| WindowCommandsButtonTemplate             | MahApps.Templates.Button.WindowCommands  | WindowCommands.xaml                   |
+| WindowCommandsToggleButtonTemplate       | MahApps.Templates.ToggleButton.WindowCommands | WindowCommands.xaml                   |
+|                                          | MahApps.Styles.Control.WindowCommands    | WindowCommands.xaml                   |
+|                                          | MahApps.Styles.Button.WindowCommands     | WindowCommands.xaml                   |
+|                                          | MahApps.Styles.ToggleButton.WindowCommands | WindowCommands.xaml                   |
+|                                          | MahApps.Styles.SplitButton.Button.WindowCommands | WindowCommands.xaml                   |
+|                                          | MahApps.Styles.SplitButton.ButtonArrow.WindowCommands | WindowCommands.xaml                   |
+|                                          | MahApps.Styles.SplitButton.WindowCommands | WindowCommands.xaml                   |
+|                                          | MahApps.Styles.DropDownButton.Button.WindowCommands | WindowCommands.xaml                   |
+|                                          | MahApps.Styles.DropDownButton.WindowCommands | WindowCommands.xaml                   |
+|                                          | MahApps.Styles.ToggleButton.ToolBarOverflow | WindowCommands.xaml                   |
+|                                          | MahApps.Templates.WindowCommands         | WindowCommands.xaml                   |
+|                                          | MahApps.Styles.WindowCommandsItem        | WindowCommands.xaml                   |
+|                                          | MahApps.Styles.WindowCommands.Base       | WindowCommands.xaml                   |
+| WindowCommandsControlStyle               | MahApps.Styles.WindowCommands            | WindowCommands.xaml                   |
+| LightWindowCommandsTemplate              | -- deleted --                            |                                       |
+| DarkWindowCommandsTemplate               | -- deleted --                            |                                       |
+|                                          | MahApps.Styles.Button.Dialogs            | BaseMetroDialog.xaml                  |
+| AccentedDialogSquareButton               | MahApps.Styles.Button.Dialogs.Accent     | BaseMetroDialog.xaml                  |
+| AccentedDialogHighlightedSquareButton    | MahApps.Styles.Button.Dialogs.AccentHighlight | BaseMetroDialog.xaml                  |
+| DialogShownStoryboard                    | MahApps.Storyboard.Dialogs.Show          | BaseMetroDialog.xaml                  |
+| DialogCloseStoryboard                    | MahApps.Storyboard.Dialogs.Close         | BaseMetroDialog.xaml                  |
+| MetroDialogTemplate                      | MahApps.Templates.BaseMetroDialog        | BaseMetroDialog.xaml                  |
+| MahApps.Metro.Styles.MetroDialog         | MahApps.Styles.BaseMetroDialog           | BaseMetroDialog.xaml                  |
+
+</details>
