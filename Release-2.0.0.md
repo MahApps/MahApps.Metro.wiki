@@ -615,4 +615,316 @@ Final naming convention is:
 
 ## Styles and Templates
 
-Coming soon...
+<details>
+<summary>Click to show the list of deleted, renamed and new styles</summary>
+
+<br />
+
+| Old Key / Name                           | New Key / Name                           | Resource Dictionary                      |
+|------------------------------------------|------------------------------------------|------------------------------------------|
+| FloatingMessageContainerStyle            | MahApps.Styles.ContentControl.FloatingMessageContainer | Controls.ContentControl.xaml             |
+| PathIconContentControlStyle              | MahApps.Styles.ContentControl.PathIcon   | Controls.ContentControl.xaml             |
+|                                          | MahApps.Styles.GridSplitter.Preview      | Controls.GridSplitter.xaml               |
+|                                          | MahApps.Styles.GridSplitter              | Controls.GridSplitter.xaml               |
+| Controls.AnimatedSingleRowTabControl.xaml | MahApps.Styles.TabControl.AnimatedSingleRow | Controls.TabControl.xaml                 |
+| ScrollBarRepeatButtonStyle               | MahApps.Styles.RepeatButton.ScrollBar.AnimatedSingleRow | Controls.TabControl.xaml                 |
+| HorizontalScrollBarTemplate              | MahApps.Templates.ScrollBar.AnimatedSingleRow.Horizontal | Controls.TabControl.xaml                 |
+| VerticalScrollBarTemplate                | MahApps.Templates.ScrollBar.AnimatedSingleRow.Vertical | Controls.TabControl.xaml                 |
+| ScrollViewerTemplate                     | MahApps.Templates.ScrollViewer.AnimatedSingleRow | Controls.TabControl.xaml                 |
+| VerticalScrollViewerTemplate             | -- deleted --                            |                                          |
+| HorizontalAnimatedSingleRowTabControl    | MahApps.Templates.TabControl.AnimatedSingleRow.Horizontal | Controls.TabControl.xaml                 |
+| VerticalAnimatedSingleRowTabControl      | MahApps.Templates.TabControl.AnimatedSingleRow.Vertical | Controls.TabControl.xaml                 |
+| Controls.AnimatedTabControl.xaml         | MahApps.Styles.TabControl.Animated       | Controls.TabControl.xaml                 |
+| MahApps.Metro.Styles.FlatButtonFocusVisualStyle | MahApps.Styles.Button.FocusVisualStyle.Flat | Controls.Buttons.xaml                    |
+| MetroFlatButton                          | MahApps.Styles.Button.Flat               | Controls.Buttons.xaml                    |
+| MetroFlatToggleButton                    | MahApps.Styles.ToggleButton.Flat         | Controls.Buttons.xaml                    |
+| MahApps.Metro.Styles.CircleButtonFocusVisualStyle | MahApps.Styles.Button.FocusVisualStyle.Circle | Controls.Buttons.xaml                    |
+| MahApps.Metro.Styles.MetroCircleFocusVisual | -- deleted --                            |                                          |
+| MetroCircleButtonFocusVisual             | -- deleted --                            |                                          |
+| MahApps.Metro.Styles.MetroCircleButtonStyle | MahApps.Styles.Button.Circle             | Controls.Buttons.xaml                    |
+| MetroCircleButtonStyle                   | -- deleted --                            |                                          |
+| ChromelessButtonTemplate                 | MahApps.Templates.Button.Chromeless      | Controls.Buttons.xaml                    |
+| ChromelessButtonStyle                    | MahApps.Styles.Button.Chromeless         | Controls.Buttons.xaml                    |
+| BaseMetroWindowButtonStyle               | MahApps.Styles.Button.MetroWindow.Base   | Controls.Buttons.xaml                    |
+| MetroBaseWindowButtonStyle               | -- deleted --                            |                                          |
+| MetroWindowButtonStyle                   | -- deleted --                            |                                          |
+| LightMetroWindowButtonStyle              | MahApps.Styles.Button.MetroWindow.Light  | Controls.Buttons.xaml                    |
+| DarkMetroWindowButtonStyle               | MahApps.Styles.Button.MetroWindow.Dark   | Controls.Buttons.xaml                    |
+| MahApps.Metro.Styles.WindowButton.Close.Light.Win10 | MahApps.Styles.Button.MetroWindow.Close.Light.Win10 | Controls.Buttons.xaml                    |
+| MahApps.Metro.Styles.WindowButton.Close.Dark.Win10 | MahApps.Styles.Button.MetroWindow.Close.Dark.Win10 | Controls.Buttons.xaml                    |
+| MahApps.Metro.Styles.MetroButton         | MahApps.Styles.Button                    | Controls.Buttons.xaml                    |
+| MetroButton                              | -- deleted --                            |                                          |
+| SquareButtonStyle                        | MahApps.Styles.Button.Square             | Controls.Buttons.xaml                    |
+| AccentedSquareButtonStyle                | MahApps.Styles.Button.Square.Accent      | Controls.Buttons.xaml                    |
+| HighlightedSquareButtonStyle             | MahApps.Styles.Button.Square.Highlight   | Controls.Buttons.xaml                    |
+| MahApps.Metro.Styles.MetroCircleToggleButtonStyle | MahApps.Styles.ToggleButton.Circle       | Controls.Buttons.xaml                    |
+| MetroCircleToggleButtonStyle             | -- deleted --                            |                                          |
+| MahApps.Metro.Styles.MetroToggleButton   | MahApps.Styles.ToggleButton              | Controls.Buttons.xaml                    |
+| MetroToggleButton                        | -- deleted --                            |                                          |
+| SquareMetroButton                        | MahApps.Styles.Button.MetroSquare        | Controls.Buttons.xaml                    |
+| MetroAccentButton                        | MahApps.Styles.Button.MetroSquare.Accent | Controls.Buttons.xaml                    |
+| ButtonDropDownStyle                      | MahApps.Styles.Button.DropDown           | Controls.Buttons.xaml                    |
+| ButtonSplitStyle                         | MahApps.Styles.Button.Split              | Controls.Buttons.xaml                    |
+| ButtonSplitArrowStyle                    | MahApps.Styles.Button.Split.Arrow        | Controls.Buttons.xaml                    |
+| MahApps.Metro.Styles.MetroCalendarDayButtonStyle | MahApps.Styles.CalendarDayButton         | Controls.Calendar.xaml                   |
+| MetroCalendarDayButtonStyle              | -- deleted --                            |                                          |
+| MahApps.Metro.Styles.MetroCalendarItemStyle | MahApps.Styles.CalendarItem              | Controls.Calendar.xaml                   |
+| PreviousButtonTemplate                   | MahApps.Templates.Button.Calendar.Previous | Controls.Calendar.xaml                   |
+| NextButtonTemplate                       | MahApps.Templates.Button.Calendar.Next   | Controls.Calendar.xaml                   |
+| HeaderButtonTemplate                     | MahApps.Templates.Button.Calendar.Header | Controls.Calendar.xaml                   |
+| PreviousCalendarButtonStyle              | MahApps.Styles.Button.Calendar.Previous  | Controls.Calendar.xaml                   |
+| NextCalendarButtonStyle                  | MahApps.Styles.Button.Calendar.Next      | Controls.Calendar.xaml                   |
+| HeaderCalendarButtonStyle                | MahApps.Styles.Button.Calendar.Header    | Controls.Calendar.xaml                   |
+| MetroCalendarItemStyle                   | -- deleted --                            |                                          |
+| MahApps.Metro.Styles.MetroCalendarButtonStyle | MahApps.Styles.CalendarButton            | Controls.Calendar.xaml                   |
+| MetroCalendarButtonStyle                 | -- deleted --                            |                                          |
+| MahApps.Metro.Styles.BaseMetroCalendar   | MahApps.Styles.Calendar.Base             | Controls.Calendar.xaml                   |
+| MahApps.Metro.Styles.MetroCalendar       | MahApps.Styles.Calendar                  | Controls.Calendar.xaml                   |
+| MetroCalendar                            | -- deleted --                            |                                          |
+| MetroCheckBox                            | MahApps.Styles.CheckBox                  | Controls.CheckBox.xaml                   |
+|                                          | MahApps.Styles.CheckBox.Win10            | Controls.CheckBox.xaml                   |
+| EditableTextBoxStyle                     | MahApps.Styles.TextBox.ComboBox.Editable | Controls.ComboBox.xaml                   |
+| MetroComboBoxDropDownToggleButtonStyle   | MahApps.Styles.ToggleButton.ComboBoxDropDown | Controls.ComboBox.xaml                   |
+| MetroComboBox                            | MahApps.Styles.ComboBox                  | Controls.ComboBox.xaml                   |
+| VirtualisedMetroComboBox                 | MahApps.Styles.ComboBox.Virtualized      | Controls.ComboBox.xaml                   |
+| MetroComboBoxItem                        | MahApps.Styles.ComboBoxItem              | Controls.ComboBox.xaml                   |
+| MetroMenu                                | MahApps.Styles.Menu                      | Controls.Menu.xaml                       |
+| MetroContextMenu                         | MahApps.Styles.ContextMenu               | Controls.ContextMenu.xaml                |
+| MetroMenuItem                            | MahApps.Styles.MenuItem                  | Controls.MenuItem.xaml                   |
+| TextBoxMetroContextMenu                  | MahApps.TextBox.ContextMenu              | Controls.ContextMenu.xaml                |
+| MenuScrollButton                         | MahApps.Styles.RepeatButton.MenuScroll   | Controls.MenuItem.xaml                   |
+| MetroDataGridCheckBox                    | MahApps.Styles.CheckBox.DataGrid         | Controls.DataGrid.xaml                   |
+|                                          | MahApps.Styles.CheckBox.DataGrid.Win10   | Controls.DataGrid.xaml                   |
+|                                          | MahApps.Styles.ComboBox.DataGrid.Editing | Controls.DataGrid.xaml                   |
+|                                          | MahApps.Styles.TextBox.DataGrid.Editing  | Controls.DataGrid.xaml                   |
+|                                          | MahApps.Styles.NumericUpDown.DataGridColumn | Controls.DataGrid.xaml                   |
+|                                          | MahApps.Styles.NumericUpDown.DataGridColumnEditing | Controls.DataGrid.xaml                   |
+| MetroColumnHeaderGripperStyle            | MahApps.Styles.Thumb.ColumnHeaderGripper | Controls.DataGrid.xaml                   |
+| MetroRowHeaderGripperStyle               | MahApps.Styles.Thumb.RowHeaderGripper    | Controls.DataGrid.xaml                   |
+| MetroDataGridColumnHeader                | MahApps.Styles.DataGridColumnHeader      | Controls.DataGrid.xaml                   |
+| MetroDataGridRowHeader                   | MahApps.Styles.DataGridRowHeader         | Controls.DataGrid.xaml                   |
+| MetroDataGridCell                        | MahApps.Styles.DataGridCell              | Controls.DataGrid.xaml                   |
+| DefaultRowValidationErrorTemplate        | MahApps.Templates.DataGridRow.ValidationError | Controls.DataGrid.xaml                   |
+| MetroDataGridRow                         | MahApps.Styles.DataGridRow               | Controls.DataGrid.xaml                   |
+| MetroDataGrid                            | MahApps.Styles.DataGrid                  | Controls.DataGrid.xaml                   |
+|                                          | MahApps.Styles.ToggleButton.ExpanderHeader.Down.DataGrid.GroupItem | Controls.DataGrid.xaml                   |
+|                                          | MahApps.Styles.GroupItem.DataGrid        | Controls.DataGrid.xaml                   |
+| AzureDataGridColumnHeader                | MahApps.Styles.DataGridColumnHeader.Azure | Controls.DataGrid.xaml                   |
+| AzureDataGridRowHeader                   | MahApps.Styles.DataGridRowHeader.Azure   | Controls.DataGrid.xaml                   |
+| AzureDataGridCell                        | MahApps.Styles.DataGridCell.Azure        | Controls.DataGrid.xaml                   |
+| AzureDataGridRow                         | MahApps.Styles.DataGridRow.Azure         | Controls.DataGrid.xaml                   |
+| AzureDataGridRowWithMargin               | MahApps.Styles.DataGridRow.AzureWithMargin | Controls.DataGrid.xaml                   |
+| AzureDataGrid                            | MahApps.Styles.DataGrid.Azure            | Controls.DataGrid.xaml                   |
+| MetroDatePicker                          | MahApps.Styles.DatePicker                | Controls.DatePicker.xaml                 |
+| MetroDatePickerTextBox                   | MahApps.Styles.DatePickerTextBox         | Controls.DatePicker.xaml                 |
+| ExpanderBaseHeaderStyle                  | MahApps.Styles.ToggleButton.ExpanderHeader.Base | Controls.Expander.xaml                   |
+| ExpanderRightHeaderStyle                 | MahApps.Styles.ToggleButton.ExpanderHeader.Right | Controls.Expander.xaml                   |
+| ExpanderUpHeaderStyle                    | MahApps.Styles.ToggleButton.ExpanderHeader.Up | Controls.Expander.xaml                   |
+| ExpanderLeftHeaderStyle                  | MahApps.Styles.ToggleButton.ExpanderHeader.Left | Controls.Expander.xaml                   |
+| ExpanderDownHeaderStyle                  | MahApps.Styles.ToggleButton.ExpanderHeader.Down | Controls.Expander.xaml                   |
+| MetroExpanderExpandStoryboard            | MahApps.Storyboard.Expander.Expand       | Controls.Expander.xaml                   |
+| MetroExpanderCollapseStoryboard          | MahApps.Storyboard.Expander.Collapse     | Controls.Expander.xaml                   |
+| MetroExpander                            | MahApps.Styles.Expander                  | Controls.Expander.xaml                   |
+| MetroGroupBox                            | MahApps.Styles.GroupBox                  | Controls.GroupBox.xaml                   |
+| MetroLabel                               | MahApps.Styles.Label                     | Controls.Label.xaml                      |
+| MetroListBox                             | MahApps.Styles.ListBox                   | Controls.ListBox.xaml                    |
+| VirtualisedMetroListBox                  | MahApps.Styles.ListBox.Virtualized       | Controls.ListBox.xaml                    |
+| MetroListBoxItem                         | MahApps.Styles.ListBoxItem               | Controls.ListBox.xaml                    |
+| MetroGridViewScrollViewerStyle           | MahApps.Styles.ScrollViewer.GridView     | Controls.ListView.xaml                   |
+| MetroListView                            | MahApps.Styles.ListView                  | Controls.ListView.xaml                   |
+| VirtualisedMetroListView                 | MahApps.Styles.ListView.Virtualized      | Controls.ListView.xaml                   |
+| MetroListViewItem                        | MahApps.Styles.ListViewItem              | Controls.ListView.xaml                   |
+| NonSelectableListViewContainerStyle      | MahApps.Styles.ListViewItem.NonSelectable | Controls.ListView.xaml                   |
+| GridViewColumnHeaderGripper              | MahApps.Styles.Thumb.GridViewColumnHeaderGripper | Controls.ListView.xaml                   |
+| MetroGridViewColumnHeader                | MahApps.Styles.GridViewColumnHeader      | Controls.ListView.xaml                   |
+| MetroPage                                | MahApps.Styles.Page                      | Controls.Page.xaml                       |
+| RevealButtonIcon                         | -- deleted --                            |                                          |
+| RevealButtonStyle                        | MahApps.Styles.Button.Reveal             | Controls.PasswordBox.xaml                |
+| DefaultRevealButtonIcon                  | MahApps.Controls.RevealIcon              | Controls.PasswordBox.xaml                |
+| DefaultCapsLockIcon                      | MahApps.Controls.CapsLockIcon            | Controls.PasswordBox.xaml                |
+| MetroPasswordBox                         | MahApps.Styles.PasswordBox               | Controls.PasswordBox.xaml                |
+| MetroButtonPasswordBox                   | MahApps.Styles.PasswordBox.Button        | Controls.PasswordBox.xaml                |
+| RevealedTextBoxStyle                     | MahApps.Styles.TextBox.PasswordBox.Revealed | Controls.PasswordBox.xaml                |
+| MetroButtonRevealedPasswordBox           | MahApps.Styles.PasswordBox.Button.Revealed | Controls.PasswordBox.xaml                |
+| Win8MetroPasswordBox                     | MahApps.Styles.PasswordBox.Win8          | Controls.PasswordBox.xaml                |
+| MahApps.Metro.Styles.ProgressBar         | MahApps.Styles.ProgressBar               | Controls.ProgressBar.xaml                |
+| MetroProgressBar                         | -- deleted --                            |                                          |
+| MetroRadioButton                         | MahApps.Styles.RadioButton               | Controls.RadioButton.xaml                |
+|                                          | MahApps.Styles.RadioButton.Win10         | Controls.RadioButton.xaml                |
+| MetroScrollBarThumbMouseOverStoryboard   | MahApps.Storyboard.ScrollBarThumbMouseOver | Controls.Scrollbars.xaml                 |
+| MetroScrollBarThumbPressedStoryboard     | MahApps.Storyboard.ScrollBarThumbPressed | Controls.Scrollbars.xaml                 |
+| MetroScrollBarRepeatButtonSmallStyle     | MahApps.Styles.RepeatButton.ScrollBarSmall | Controls.Scrollbars.xaml                 |
+| MetroScrollBarRepeatButtonLargeStyle     | MahApps.Styles.RepeatButton.ScrollBarLarge | Controls.Scrollbars.xaml                 |
+| MetroScrollBarThumbStyle                 | MahApps.Styles.Thumb.ScrollBar           | Controls.Scrollbars.xaml                 |
+| HorizontalScrollBar                      | MahApps.Templates.ScrollBar.Horizontal   | Controls.Scrollbars.xaml                 |
+| VerticalScrollBar                        | MahApps.Templates.ScrollBar.Vertical     | Controls.Scrollbars.xaml                 |
+| MetroScrollBar                           | MahApps.Styles.ScrollBar                 | Controls.Scrollbars.xaml                 |
+| MetroScrollViewer                        | MahApps.Styles.ScrollViewer              | Controls.Scrollbars.xaml                 |
+| DropShadowBrush                          | DropShadowBrush                          | Controls.Shadows.xaml                    |
+| HorizontalThumbHeight                    | MahApps.Sizes.Slider.HorizontalThumb.Height | Controls.Slider.xaml                     |
+| HorizontalThumbWidth                     | MahApps.Sizes.Slider.HorizontalThumb.Width | Controls.Slider.xaml                     |
+| VerticalThumbWidth                       | MahApps.Sizes.Slider.VerticalThumb.Width | Controls.Slider.xaml                     |
+| VerticalThumbHeight                      | MahApps.Sizes.Slider.VerticalThumb.Height | Controls.Slider.xaml                     |
+| MahApps.Metro.Styles.Slider.Thumb        | MahApps.Styles.Thumb.Slider              | Controls.Slider.xaml                     |
+| MahApps.Metro.Styles.Slider.HorizontalTrack | MahApps.Styles.RepeatButton.Slider.HorizontalTrack | Controls.Slider.xaml                     |
+| MahApps.Metro.Styles.Slider.HorizontalTrackValue | MahApps.Styles.RepeatButton.Slider.HorizontalTrackValue | Controls.Slider.xaml                     |
+| MahApps.Metro.Styles.Slider.VerticalTrack | MahApps.Styles.RepeatButton.Slider.VerticalTrack | Controls.Slider.xaml                     |
+| MahApps.Metro.Styles.Slider.VerticalTrackValue | MahApps.Styles.RepeatButton.Slider.VerticalTrackValue | Controls.Slider.xaml                     |
+| MahApps.Metro.Styles.Slider.HorizontalTemplate | MahApps.Templates.Slider.Horizontal      | Controls.Slider.xaml                     |
+| MahApps.Metro.Styles.Slider.VerticalTemplate | MahApps.Templates.Slider.Vertical        | Controls.Slider.xaml                     |
+| MahApps.Metro.Styles.Slider              | MahApps.Styles.Slider                    | Controls.Slider.xaml                     |
+| HorizontalSliderThumb                    | -- deleted --                            |                                          |
+| HorizontalTrackLargeDecrease             | -- deleted --                            |                                          |
+| HorizontalTrackValue                     | -- deleted --                            |                                          |
+| HorizontalSliderTemplate                 | -- deleted --                            |                                          |
+| VerticalSliderThumb                      | -- deleted --                            |                                          |
+| VerticalTrackLargeDecrease               | -- deleted --                            |                                          |
+| VerticalTrackValue                       | -- deleted --                            |                                          |
+| VerticalSliderTemplate                   | -- deleted --                            |                                          |
+| MetroSlider                              | -- deleted --                            |                                          |
+| MahApps.Metro.Styles.Slider.Thumb.Win10  | MahApps.Styles.Thumb.Slider.Win10        | Controls.Slider.xaml                     |
+| MahApps.Metro.Styles.Slider.HorizontalTrack.Win10 | MahApps.Styles.RepeatButton.Slider.HorizontalTrack.Win10 | Controls.Slider.xaml                     |
+| MahApps.Metro.Styles.Slider.VerticalTrack.Win10 | MahApps.Styles.RepeatButton.Slider.VerticalTrack.Win10 | Controls.Slider.xaml                     |
+| MahApps.Metro.Styles.Slider.HorizontalTemplate.Win10 | MahApps.Templates.Slider.Horizontal.Win10 | Controls.Slider.xaml                     |
+| MahApps.Metro.Styles.Slider.VerticalTemplate.Win10 | MahApps.Templates.Slider.Vertical.Win10  | Controls.Slider.xaml                     |
+| MahApps.Metro.Styles.Slider.Win10        | MahApps.Styles.Slider.Win10              | Controls.Slider.xaml                     |
+| MetroStatusBarItem                       | MahApps.Styles.StatusBarItem             | Controls.StatusBar.xaml                  |
+| MetroStatusBarSeparator                  | MahApps.Styles.Separator.StatusBar       | Controls.StatusBar.xaml                  |
+| MetroStatusBar                           | MahApps.Styles.StatusBar                 | Controls.StatusBar.xaml                  |
+| MetroTabControl                          | MahApps.Styles.TabControl                | Controls.TabControl.xaml                 |
+| MetroTabItem                             | MahApps.Styles.TabItem                   | Controls.TabControl.xaml                 |
+| MetroTextBlock                           | MahApps.Styles.TextBlock                 | Controls.TextBlock.xaml                  |
+| MahApps.Metro.Styles.MetroWatermarkTextBlock | MahApps.Styles.TextBlock.Watermark       | Controls.TextBlock.xaml                  |
+| MetroAutoCollapsingTextBlock             | MahApps.Styles.TextBlock.AutoCollapsing  | Controls.TextBlock.xaml                  |
+| MetroTextBox                             | MahApps.Styles.TextBox                   | Controls.TextBox.xaml                    |
+| MetroButtonTextBox                       | MahApps.Styles.TextBox.Button            | Controls.TextBox.xaml                    |
+| ButtonCommandMetroTextBox                | -- deleted --                            |                                          |
+| SearchMetroTextBox                       | MahApps.Styles.TextBox.Search            | Controls.TextBox.xaml                    |
+| MetroRichTextBox                         | MahApps.Styles.RichTextBox               | Controls.TextBox.xaml                    |
+|                                          | MahApps.Styles.RichTextBox.Button        | Controls.TextBox.xaml                    |
+| MetroToggleSwitchButton                  | -- deleted --                            |                                          |
+| MetroToggleSwitch                        | MahApps.Styles.ToggleSwitch              | Themes/ToggleSwitch.xaml                 |
+| MahApps.Metro.Styles.ToggleSwitchButton.Win10 | -- deleted --                            |                                          |
+| MahApps.Metro.Styles.ToggleSwitch.Win10  | -- deleted --                            |                                          |
+| ToolBarButtonBaseStyle                   | MahApps.Styles.Button.ToolBar            | Controls.Toolbar.xaml                    |
+|                                          | MahApps.Styles.ToggleButton.ToolBar      | Controls.Toolbar.xaml                    |
+| ToolBarThumbStyle                        | MahApps.Styles.Thumb.ToolBar             | Controls.Toolbar.xaml                    |
+| ToolBarOverflowButtonStyle               | MahApps.Styles.ToggleButton.ToolBarOverflow | Controls.Toolbar.xaml                    |
+| ToolBar                                  | MahApps.Styles.ToolBar                   | Controls.Toolbar.xaml                    |
+| ToolBarTray                              | MahApps.Styles.ToolBarTray               | Controls.Toolbar.xaml                    |
+| MetroToolTip                             | MahApps.Styles.ToolTip                   | Controls.Tooltip.xaml                    |
+| ExpandCollapseToggleStyle                | MahApps.Styles.ToggleButton.TreeViewItem.ExpandCollapse | Controls.TreeView.xaml                   |
+| TreeViewItemFocusVisual                  | -- deleted --                            |                                          |
+| MetroTreeViewItem                        | MahApps.Styles.TreeViewItem              | Controls.TreeView.xaml                   |
+| MetroTreeView                            | MahApps.Styles.TreeView                  | Controls.TreeView.xaml                   |
+| VirtualisedMetroTreeView                 | MahApps.Styles.TreeView.Virtualized      | Controls.TreeView.xaml                   |
+| MetroFlatButton                          | MahApps.Styles.Button.Flat               | Controls.Buttons.xaml, Controls.FlatButton.xaml |
+| MahApps.Metro.Styles.FlatSlider.Track    | MahApps.Styles.RepeatButton.SliderTrack.Flat | Controls.FlatSlider.xaml                 |
+| SliderButtonStyle                        | -- deleted --                            |                                          |
+| MahApps.Metro.Styles.FlatSlider.Thumb    | MahApps.Styles.Thumb.Slider.Flat         | Controls.FlatSlider.xaml                 |
+| SliderThumbStyle                         | -- deleted --                            |                                          |
+| MahApps.Metro.Styles.FlatSlider.TickBar  | MahApps.Styles.TickBar.Slider.Flat       | Controls.FlatSlider.xaml                 |
+| SliderTickBarStyle                       | -- deleted --                            |                                          |
+| MahApps.Metro.Styles.FlatSlider.HorizontalTemplate | MahApps.Templates.Slider.Horizontal.Flat | Controls.FlatSlider.xaml                 |
+| HorizontalSlider                         | -- deleted --                            |                                          |
+| MahApps.Metro.Styles.FlatSlider.VerticalTemplate | MahApps.Templates.Slider.Vertical.Flat   | Controls.FlatSlider.xaml                 |
+| VerticalSlider                           | -- deleted --                            |                                          |
+| MahApps.Metro.Styles.FlatSlider          | MahApps.Styles.Slider.Flat               | Controls.FlatSlider.xaml                 |
+| FlatSlider                               | -- deleted --                            |                                          |
+| ExpoEaseIn                               | -- deleted --                            |                                          |
+| ExpoEaseOut                              | -- deleted --                            |                                          |
+| ExpoEaseInOut                            | MahApps.ExponentialEase.EaseInOut        | Controls.Shared.xaml                     |
+| WaitingForDataEffect                     | MahApps.DropShadowEffect.WaitingForData  | Controls.Shared.xaml                     |
+| WaitingForDataStoryboard                 | MahApps.Storyboard.WaitingForData        | Controls.Shared.xaml                     |
+| HideFloatingMessageStoryboard            | MahApps.Storyboard.HideFloatingMessage   | Controls.Shared.xaml                     |
+| ShowFloatingMessageStoryboard            | MahApps.Storyboard.ShowFloatingMessage   | Controls.Shared.xaml                     |
+| enterGotFocus                            | MahApps.Storyboard.EnterGotFocus         | Controls.Shared.xaml                     |
+| exitGotFocus                             | MahApps.Storyboard.ExitGotFocus          | Controls.Shared.xaml                     |
+| enterHasText                             | MahApps.Storyboard.EnterHasText          | Controls.Shared.xaml                     |
+| exitHasText                              | MahApps.Storyboard.ExitHasText           | Controls.Shared.xaml                     |
+|                                          | MahApps.Storyboard.EnterGotFocus.DatePickerTextBox | Controls.Shared.xaml                     |
+|                                          | MahApps.Storyboard.ExitGotFocus.DatePickerTextBox | Controls.Shared.xaml                     |
+|                                          | MahApps.Storyboard.EnterHasText.DatePickerTextBox | Controls.Shared.xaml                     |
+|                                          | MahApps.Storyboard.ExitHasText.DatePickerTextBox | Controls.Shared.xaml                     |
+| MetroScrollBarHeight                     | MahApps.Sizes.ScrollBar.Height           | Controls.Scrollbars.xaml                 |
+| MetroScrollBarWidth                      | MahApps.Sizes.ScrollBar.Width            | Controls.Scrollbars.xaml                 |
+| HorizontalScrollBarRepeatButtonWidth     | MahApps.Sizes.ScrollBar.HorizontalRepeatButton.Width | Controls.Scrollbars.xaml                 |
+| VerticalScrollBarRepeatButtonHeight      | MahApps.Sizes.ScrollBar.VerticalRepeatButton.Height | Controls.Scrollbars.xaml                 |
+| MetroValidationPopup                     | MahApps.Styles.CustomValidationPopup     | Controls.ValidationError.xaml            |
+| ValidationErrorTemplate                  | MahApps.Templates.ValidationError        | Controls.ValidationError.xaml            |
+| FlatButton.xaml                          |                                          | Controls.FlatButton.xaml                 |
+| FlatSlider.xaml                          |                                          | Controls.FlatSlider.xaml                 |
+| Shared.xaml                              |                                          | Controls.Shared.xaml                     |
+| Sizes.xaml                               | -- deleted --                            |                                          |
+| ValidationErrorTemplate.xaml             |                                          | Controls.ValidationError.xaml            |
+| Clean/Clean.xaml                         |                                          | Clean/Controls.xaml                      |
+| Clean/CleanGroupBox.xaml                 |                                          | Clean/GroupBox.xaml                      |
+| Clean/CleanStatusBar.xaml                |                                          | Clean/StatusBar.xaml                     |
+| Clean/CleanWindow.xaml                   |                                          | Clean/MetroWindow.xaml                   |
+| Clean/CleanWindowButtonCommands.xaml     |                                          | Clean/WindowButtonCommands.xaml          |
+| Clean/CleanWindowButtons.xaml            |                                          | Clean/WindowButtons.xaml                 |
+| Clean/CleanWindowCommands.xaml           |                                          | Clean/WindowCommands.xaml                |
+| CleanGroupBoxStyleKey                    | MahApps.Styles.GroupBox.Clean            | Clean/GroupBox.xaml                      |
+| CleanMetroStatusBarKey                   | MahApps.Styles.StatusBar.Clean           | Clean/StatusBar.xaml                     |
+| CleanMetroStatusBarSeparator             | MahApps.Styles.Separator.Clean           | Clean/StatusBar.xaml                     |
+| CleanWindowStyleKey                      | MahApps.Styles.MetroWindow.Clean         | Clean/MetroWindow.xaml                   |
+| CleanWindowButtonCommandsStyleKey        | MahApps.Styles.WindowButtonCommands.Clean | Clean/WindowButtonCommands.xaml          |
+|                                          | MahApps.Styles.WindowButtonCommands.Clean.Win10 | Clean/WindowButtonCommands.xaml          |
+|                                          | MahApps.Styles.Button.MetroWindow.Light.Clean | Clean/WindowButtons.xaml                 |
+|                                          | MahApps.Styles.Button.MetroWindow.Dark.Clean | Clean/WindowButtons.xaml                 |
+| LightCleanWindowCloseButtonStyle         | MahApps.Styles.Button.MetroWindow.Close.Light.Clean | Clean/WindowButtons.xaml                 |
+| DarkCleanWindowCloseButtonStyle          | MahApps.Styles.Button.MetroWindow.Close.Dark.Clean | Clean/WindowButtons.xaml                 |
+|                                          | MahApps.Styles.Button.MetroWindow.Close.Light.Clean.Win10 | Clean/WindowButtons.xaml                 |
+|                                          | MahApps.Styles.Button.MetroWindow.Close.Dark.Clean.Win10 | Clean/WindowButtons.xaml                 |
+| CleanWindowButtonStyle                   | -- deleted --                            |                                          |
+| CleanCloseWindowButtonStyle              | -- deleted --                            |                                          |
+| CleanWindowCommandsStyleKey              | MahApps.Styles.WindowCommands.Clean      | Clean/WindowCommands.xaml                |
+| VS/Styles.xaml                           |                                          | VS/Controls.xaml                         |
+| VS/Button.xaml                           |                                          | VS/Button.xaml                           |
+| VS/Expander.xaml                         |                                          | VS/Expander.xaml                         |
+| VS/GroupBox.xaml                         |                                          | VS/GroupBox.xaml                         |
+| VS/ListBox.xaml                          |                                          | VS/ListBox.xaml                          |
+| VS/Menu.xaml                             |                                          | VS/Menu.xaml                             |
+|                                          |                                          | VS/MenuItem.xaml                         |
+|                                          |                                          | VS/ContextMenu.xaml                      |
+| VS/ScrollBar.xaml                        |                                          | VS/ScrollBar.xaml                        |
+| VS/TabControl.xaml                       |                                          | VS/TabControl.xaml                       |
+| VS/TextBox.xaml                          |                                          | VS/TextBox.xaml                          |
+| VS/Window.xaml                           |                                          | VS/MetroWindow.xaml                      |
+| StandardButton                           | MahApps.Styles.Button.VisualStudio       | VS/Button.xaml                           |
+| LinkButton                               | MahApps.Styles.Button.Link.VisualStudio  | VS/Button.xaml                           |
+| ExpanderBaseHeaderStyle                  | MahApps.Styles.ToggleButton.ExpanderHeader.Base.VisualStudio | VS/Expander.xaml                         |
+| ExpanderRightHeaderStyle                 | MahApps.Styles.ToggleButton.ExpanderHeader.Right.VisualStudio | VS/Expander.xaml                         |
+| ExpanderUpHeaderStyle                    | MahApps.Styles.ToggleButton.ExpanderHeader.Up.VisualStudio | VS/Expander.xaml                         |
+| ExpanderLeftHeaderStyle                  | MahApps.Styles.ToggleButton.ExpanderHeader.Left.VisualStudio | VS/Expander.xaml                         |
+| ExpanderDownHeaderStyle                  | MahApps.Styles.ToggleButton.ExpanderHeader.Down.VisualStudio | VS/Expander.xaml                         |
+| MetroExpanderExpandStoryboard            | MahApps.Storyboard.Expander.Expand.VS    | VS/Expander.xaml                         |
+| MetroExpanderCollapseStoryboard          | MahApps.Storyboard.Expander.Collapse.VS  | VS/Expander.xaml                         |
+| StandardExpander                         | MahApps.Styles.Expander.VisualStudio     | VS/Expander.xaml                         |
+| GroupBoxHeaderThemeFontSize              | MahApps.Sizes.GroupBox.HeaderThemeFont   | VS/GroupBox.xaml                         |
+| StandardGroupBox                         | MahApps.Styles.GroupBox.VisualStudio     | VS/GroupBox.xaml                         |
+| StandardListBox                          | MahApps.Styles.ListBox.VisualStudio      | VS/ListBox.xaml                          |
+|                                          | MahApps.Styles.ListBoxItem.VisualStudio  | VS/ListBox.xaml                          |
+| StandardMenu                             | MahApps.Styles.Menu.VisualStudio         | VS/Menu.xaml                             |
+| StandardMenuItem                         | MahApps.Styles.MenuItem.VisualStudio     | VS/MenuItem.xaml                         |
+|                                          | MahApps.Styles.ContextMenu.VisualStudio  | VS/ContextMenu.xaml                      |
+| ScrollBarLineButton                      | MahApps.Styles.RepeatButton.ScrollBarLine.VisualStudio | VS/ScrollBar.xaml                        |
+| ScrollBarPageButton                      | MahApps.Styles.RepeatButton.ScrollBarPage.VisualStudio | VS/ScrollBar.xaml                        |
+| ScrollBarThumb                           | MahApps.Styles.Thumb.ScrollBar.VisualStudio | VS/ScrollBar.xaml                        |
+| HorizontalScrollBar                      | MahApps.Templates.ScrollBar.Horizontal.VisualStudio | VS/ScrollBar.xaml                        |
+| VerticalScrollBar                        | MahApps.Templates.ScrollBar.Vertical.VisualStudio | VS/ScrollBar.xaml                        |
+| StandardScrollBar                        | MahApps.Styles.ScrollBar.VisualStudio    | VS/ScrollBar.xaml                        |
+| TabItemFontSize                          | MahApps.Font.Size.TabItem                | VS/TabControl.xaml                       |
+| StandardTabControl                       | MahApps.Styles.TabControl.VisualStudio   | VS/TabControl.xaml                       |
+| StandardTabItemCloseButtonStyle          | MahApps.Styles.Button.TabItemClose.VisualStudio | VS/TabControl.xaml                       |
+| StandardTabItem                          | MahApps.Styles.TabItem.VisualStudio      | VS/TabControl.xaml                       |
+| ClosableTabItemTemplate                  | MahApps.Templates.TabItem.Closable.VisualStudio | VS/TabControl.xaml                       |
+| WorkspacesTemplate                       | MahApps.Templates.TabControl.Workspaces.VisualStudio | VS/TabControl.xaml                       |
+| StandardTextBox                          | MahApps.Styles.TextBox.VisualStudio      | VS/TextBox.xaml                          |
+| SearchTextBox                            | MahApps.Styles.TextBox.Search.VisualStudio | VS/TextBox.xaml                          |
+| VSWindowStyleKey                         | MahApps.Styles.MetroWindow.VisualStudio  | VS/MetroWindow.xaml                      |
+| VSWindowButtonStyle                      | MahApps.Styles.Button.Window.VisualStudio | VS/MetroWindow.xaml                      |
+|                                          | MahApps.Styles.Button.Window.Notification.VisualStudio | VS/MetroWindow.xaml                      |
+|                                          | MahApps.Styles.TextBox.Window.QuickLaunch.VisualStudio | VS/MetroWindow.xaml                      |
+
+</details>
