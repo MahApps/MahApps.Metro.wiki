@@ -1,6 +1,6 @@
 # MahApps v2.0
 
-## Main Breaking Chnages
+## Main Breaking Changes
 
 - All marked obsolete code were removed
 - Drop support for .Net 4.0
