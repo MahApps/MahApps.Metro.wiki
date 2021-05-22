@@ -1,4 +1,4 @@
-## Quick started for developers
+## Quick start for developers
 
 * Download the `.NET Core 3.x` SDK and Runtime from [here](https://dotnet.microsoft.com/download/dotnet-core/3.1)
 * Make sure you have [Visual Studio 2019 16.8.x (or Preview)](https://visualstudio.microsoft.com) installed (this could also be the Community Edition)
