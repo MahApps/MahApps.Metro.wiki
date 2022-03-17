@@ -10,7 +10,7 @@
 - [[Contributing]] to MahApps.Metro
 - [[Bug Reports|About-Bug-Reports]] Please read this before submitting an issue.
 - [[Visual Studio Templates|Visual-Studio-Templates]]
-- [Releases](https://github.com/MahApps/MahApps.Metro/releases)
+- [Releases](https://bit.ly/3tgGdRD)
 
 ### AppVeyor builds
 
