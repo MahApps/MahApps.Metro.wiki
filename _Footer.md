@@ -1,1 +1,0 @@
-Full MahApps documentation is available at https://mahapps.com
